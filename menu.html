@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Amour de Four</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  <script src="ai-recognizer.js" defer></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">AF</span><span>Amour <i>de</i> Four</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About Us</a><a class="active" href="menu.html">Menu</a><a href="contact.html">Contact Us</a></nav><a class="header-cta" href="contact.html">Contact Us <span>↗</span></a></header>
+<main>
+  <section class="page-hero menu-hero"><p class="eyebrow">A taste worth sharing</p><h1>Our <em>menu.</em></h1><p>Thoughtfully made pastries and comforting drinks, inspired by French tradition and Filipino flair.</p></section>
+  <section class="menu-section section-pad">
+    <div class="section-heading"><div><p class="eyebrow">Freshly made favorites</p><h2>Pastries & <em>desserts</em></h2></div><p class="section-side-note">Our menu is being prepared. Please contact us for current availability and pricing.</p></div>
+    <div class="product-grid">
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Classic croissant"><div class="product-info"><h3>Classic Croissant</h3><p>A masterfully baked buttery pastry, layered with precision and served fresh.</p><span class="product-tag">French pastry</span></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=900&q=85" alt="French macarons"><div class="product-info"><h3>French Macarons</h3><p>Artisanal shells filled with a smooth filling, crafted with French-inspired care.</p><span class="product-tag">Sweet treat</span></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Almond cake"><div class="product-info"><h3>Almond Cake</h3><p>A moist, fragrant cake with a delicate finish, baked with care.</p><span class="product-tag">Cake</span></div></article>
+    </div>
+  </section>
+  <section class="beverages section-pad"><p class="eyebrow">Sip something lovely</p><h2>Refreshing <em>beverages.</em></h2><div class="beverage-list"><article><span>01</span><div><h3>Artisanal Coffee</h3><p>Thoughtfully brewed coffee for a rich, comforting experience.</p></div></article><article><span>02</span><div><h3>Aromatic Teas</h3><p>A soothing selection of aromatic teas for a gentle pause.</p></div></article><article><span>03</span><div><h3>Refreshing Infusions</h3><p>Light and refreshing drinks to brighten your day.</p></div></article></div></section>
+  <section class="bundle-feature"><div class="bundle-image" role="img" aria-label="Croissant, macaron and espresso served together"></div><div class="bundle-copy"><p class="eyebrow">A little of everything</p><h2>The signature <em>bundle.</em></h2><p>Enjoy a curated combination of French-inspired pastries and a comforting drink. Ask us about available bundles and current prices.</p><a class="button button-dark" href="contact.html">Ask about bundles <span>→</span></a></div></section>
+
+  <section class="ai-section section-pad" id="ai-recognizer">
+    <div class="ai-heading"><p class="eyebrow">Powered by Google Teachable Machine</p><h2>Discover with <em>AI.</em></h2><p>Upload a food photo and our image model will predict whether it belongs to pastries, cakes & desserts, or beverages.</p></div>
+    <div class="recognizer">
+      <div class="recognizer-upload"><div class="upload-icon">✳</div><h3>AI Pastry Recognizer</h3><p>Select a clear image from your device to get started.</p><label class="button button-rose upload-button" for="image-upload">Choose an image</label><input id="image-upload" type="file" accept="image/*" hidden><img id="image-preview" alt="Your uploaded food preview" hidden><p id="ai-status" class="ai-status" aria-live="polite">AI model is not connected yet. Add your Teachable Machine model URL in js/ai-recognizer.js.</p></div>
+      <div class="recognizer-results"><h3>Recognition results</h3><p class="muted">Your prediction will appear here.</p><div id="prediction-results" class="prediction-results"><div class="empty-result">✧<br><span>Waiting for an image</span></div></div><p class="fine-print">Predictions are estimates from a student-trained model and may not always be correct.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">AF</span><span>Amour <i>de</i> Four</span></a><p>Baked with Love, Crafted with Passion.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></div><small>© <span data-year></span> Amour de Four. All rights reserved.</small></footer>
+</body></html>
